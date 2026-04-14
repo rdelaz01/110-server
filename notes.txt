@@ -1,0 +1,11 @@
+--- Create Venv(virtual Ennvironment) ---
+WIN py/python -m venv venv 
+
+--- Activate the venv ---
+WIN venv/Script/activate 
+
+--- Install Flask ---
+pip install Flask
+
+--- Run App ---
+WIN py/python server.py 
